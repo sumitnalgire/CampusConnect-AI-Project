@@ -1,0 +1,8 @@
+{
+  "name": "CampusConnect AI",
+  "description": "Smart Campus Management Platform connecting college students, faculty, and administrators with announcements, academic resources, campus events, helpdesk ticketing, and an interactive campus assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
